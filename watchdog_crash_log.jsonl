@@ -1,0 +1,44 @@
+{"timestamp": "2026-04-08T08:48:56.083480", "event": "WATCHDOG_STOPPED", "restart_total": 0}
+{"timestamp": "2026-04-08T08:48:56.545530", "event": "SOFT_RESET", "reason": "Process died (exit code 1)", "restart_count": 0, "pid_killed": 32740}
+{"timestamp": "2026-04-08T08:48:57.562256", "event": "CV_STARTED", "pid": 35460}
+{"timestamp": "2026-04-08T08:49:01.007122", "event": "CV_STARTED", "pid": 35792}
+{"timestamp": "2026-04-08T08:52:58.881784", "event": "WATCHDOG_STOPPED", "restart_total": 0}
+{"timestamp": "2026-04-08T08:52:59.041877", "event": "SOFT_RESET", "reason": "Process died (exit code 1)", "restart_count": 0, "pid_killed": 35792}
+{"timestamp": "2026-04-08T08:53:00.055438", "event": "CV_STARTED", "pid": 4320}
+{"timestamp": "2026-04-08T08:53:49.126162", "event": "CV_STARTED", "pid": 9676}
+{"timestamp": "2026-04-08T08:56:43.361168", "event": "WATCHDOG_STOPPED", "restart_total": 0}
+{"timestamp": "2026-04-08T08:56:43.636609", "event": "SOFT_RESET", "reason": "Process died (exit code 1)", "restart_count": 0, "pid_killed": 9676}
+{"timestamp": "2026-04-08T08:56:44.648724", "event": "CV_STARTED", "pid": 9188}
+{"timestamp": "2026-04-08T08:56:53.093450", "event": "CV_STARTED", "pid": 34228}
+{"timestamp": "2026-04-08T08:59:53.206872", "event": "WATCHDOG_STOPPED", "restart_total": 0}
+{"timestamp": "2026-04-08T08:59:53.601597", "event": "SOFT_RESET", "reason": "Process died (exit code 1)", "restart_count": 0, "pid_killed": 34228}
+{"timestamp": "2026-04-08T08:59:54.618547", "event": "CV_STARTED", "pid": 37084}
+{"timestamp": "2026-04-08T09:00:00.269340", "event": "CV_STARTED", "pid": 32176}
+{"timestamp": "2026-04-08T09:00:40.022490", "event": "WATCHDOG_STOPPED", "restart_total": 0}
+{"timestamp": "2026-04-08T09:00:40.643344", "event": "SOFT_RESET", "reason": "Process died (exit code 1)", "restart_count": 0, "pid_killed": 32176}
+{"timestamp": "2026-04-08T09:00:41.661766", "event": "CV_STARTED", "pid": 11224}
+{"timestamp": "2026-04-08T09:00:45.495482", "event": "CV_STARTED", "pid": 28408}
+{"timestamp": "2026-04-08T09:00:54.362731", "event": "WATCHDOG_STOPPED", "restart_total": 0}
+{"timestamp": "2026-04-08T09:00:54.677679", "event": "SOFT_RESET", "reason": "Process died (exit code 1)", "restart_count": 0, "pid_killed": 28408}
+{"timestamp": "2026-04-08T09:00:55.691715", "event": "CV_STARTED", "pid": 13372}
+{"timestamp": "2026-04-08T09:06:46.507321", "event": "CV_STARTED", "pid": 28280}
+{"timestamp": "2026-04-08T09:06:52.426458", "event": "WATCHDOG_STOPPED", "restart_total": 0}
+{"timestamp": "2026-04-08T09:06:52.621557", "event": "SOFT_RESET", "reason": "Process died (exit code 1)", "restart_count": 0, "pid_killed": 28280}
+{"timestamp": "2026-04-08T09:06:53.639873", "event": "CV_STARTED", "pid": 19232}
+{"timestamp": "2026-04-08T09:07:52.381601", "event": "CV_STARTED", "pid": 8260}
+{"timestamp": "2026-04-08T09:07:55.358572", "event": "WATCHDOG_STOPPED", "restart_total": 0}
+{"timestamp": "2026-04-08T09:07:55.481560", "event": "SOFT_RESET", "reason": "Process died (exit code 1)", "restart_count": 0, "pid_killed": 8260}
+{"timestamp": "2026-04-08T09:07:56.495839", "event": "CV_STARTED", "pid": 9600}
+{"timestamp": "2026-04-08T09:08:21.953604", "event": "CV_STARTED", "pid": 21880}
+{"timestamp": "2026-04-08T09:08:29.536309", "event": "WATCHDOG_STOPPED", "restart_total": 0}
+{"timestamp": "2026-04-08T09:08:30.037045", "event": "SOFT_RESET", "reason": "Process died (exit code 1)", "restart_count": 0, "pid_killed": 21880}
+{"timestamp": "2026-04-08T09:08:31.077692", "event": "CV_STARTED", "pid": 1836}
+{"timestamp": "2026-04-08T09:10:12.155892", "event": "CV_STARTED", "pid": 24968}
+{"timestamp": "2026-04-08T09:10:15.381550", "event": "WATCHDOG_STOPPED", "restart_total": 0}
+{"timestamp": "2026-04-08T09:10:33.777058", "event": "CV_STARTED", "pid": 16944}
+{"timestamp": "2026-04-08T09:10:36.129888", "event": "WATCHDOG_STOPPED", "restart_total": 0}
+{"timestamp": "2026-04-08T12:35:21.991092", "event": "CV_STARTED", "pid": 14524}
+{"timestamp": "2026-04-08T12:35:24.500041", "event": "WATCHDOG_STOPPED", "restart_total": 0}
+{"timestamp": "2026-04-08T15:14:15.455541", "event": "CV_STARTED", "pid": 3280}
+
+{"timestamp": "2026-04-08T15:17:21.826172", "event": "WATCHDOG_STOPPED", "restart_total": 0}

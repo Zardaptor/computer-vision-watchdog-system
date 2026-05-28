@@ -1,0 +1,282 @@
+2026-04-08 14:30:45,484 [WATCHDOG] INFO: Watchdog service started.
+2026-04-08 14:30:45,485 [WATCHDOG] INFO: Heartbeat file: C:\Users\suraj\AppData\Local\Temp\cv_heartbeat
+2026-04-08 14:30:45,485 [WATCHDOG] INFO: Starting CV process (attempt #1)...
+2026-04-08 14:30:45,495 [WATCHDOG] INFO: Logged event: CV_STARTED | {'pid': 28408}
+2026-04-08 14:30:45,496 [WATCHDOG] INFO: CV process started. PID=28408
+2026-04-08 14:30:54,362 [WATCHDOG] INFO: Watchdog shutting down gracefully...
+2026-04-08 14:30:54,363 [WATCHDOG] INFO: Logged event: WATCHDOG_STOPPED | {'restart_total': 0}
+2026-04-08 14:30:54,676 [WATCHDOG] ERROR: SOFT RESET triggered. Reason: Process died (exit code 1)
+2026-04-08 14:30:54,678 [WATCHDOG] INFO: Logged event: SOFT_RESET | {'reason': 'Process died (exit code 1)', 'restart_count': 0, 'pid_killed': 28408}
+2026-04-08 14:30:55,685 [WATCHDOG] INFO: Starting CV process (attempt #2)...
+2026-04-08 14:30:55,692 [WATCHDOG] INFO: Logged event: CV_STARTED | {'pid': 13372}
+2026-04-08 14:30:55,693 [WATCHDOG] INFO: CV process started. PID=13372
+2026-04-08 14:36:46,498 [WATCHDOG] INFO: Watchdog service started.
+2026-04-08 14:36:46,499 [WATCHDOG] INFO: Heartbeat file: C:\Users\suraj\AppData\Local\Temp\cv_heartbeat
+2026-04-08 14:36:46,499 [WATCHDOG] INFO: Starting CV process (attempt #1)...
+2026-04-08 14:36:46,507 [WATCHDOG] INFO: Logged event: CV_STARTED | {'pid': 28280}
+2026-04-08 14:36:46,508 [WATCHDOG] INFO: CV process started. PID=28280
+2026-04-08 14:36:52,424 [WATCHDOG] INFO: Watchdog shutting down gracefully...
+2026-04-08 14:36:52,427 [WATCHDOG] INFO: Logged event: WATCHDOG_STOPPED | {'restart_total': 0}
+2026-04-08 14:36:52,621 [WATCHDOG] ERROR: SOFT RESET triggered. Reason: Process died (exit code 1)
+2026-04-08 14:36:52,622 [WATCHDOG] INFO: Logged event: SOFT_RESET | {'reason': 'Process died (exit code 1)', 'restart_count': 0, 'pid_killed': 28280}
+2026-04-08 14:36:53,633 [WATCHDOG] INFO: Starting CV process (attempt #2)...
+2026-04-08 14:36:53,639 [WATCHDOG] INFO: Logged event: CV_STARTED | {'pid': 19232}
+2026-04-08 14:36:53,641 [WATCHDOG] INFO: CV process started. PID=19232
+2026-04-08 14:37:52,371 [WATCHDOG] INFO: Watchdog service started.
+2026-04-08 14:37:52,372 [WATCHDOG] INFO: Heartbeat file: C:\Users\suraj\AppData\Local\Temp\cv_heartbeat
+2026-04-08 14:37:52,372 [WATCHDOG] INFO: Starting CV process (attempt #1)...
+2026-04-08 14:37:52,381 [WATCHDOG] INFO: Logged event: CV_STARTED | {'pid': 8260}
+2026-04-08 14:37:52,382 [WATCHDOG] INFO: CV process started. PID=8260
+2026-04-08 14:37:55,356 [WATCHDOG] INFO: Watchdog shutting down gracefully...
+2026-04-08 14:37:55,359 [WATCHDOG] INFO: Logged event: WATCHDOG_STOPPED | {'restart_total': 0}
+2026-04-08 14:37:55,481 [WATCHDOG] ERROR: SOFT RESET triggered. Reason: Process died (exit code 1)
+2026-04-08 14:37:55,482 [WATCHDOG] INFO: Logged event: SOFT_RESET | {'reason': 'Process died (exit code 1)', 'restart_count': 0, 'pid_killed': 8260}
+2026-04-08 14:37:56,491 [WATCHDOG] INFO: Starting CV process (attempt #2)...
+2026-04-08 14:37:56,496 [WATCHDOG] INFO: Logged event: CV_STARTED | {'pid': 9600}
+2026-04-08 14:37:56,502 [WATCHDOG] INFO: CV process started. PID=9600
+2026-04-08 14:38:21,943 [WATCHDOG] INFO: Watchdog service started.
+2026-04-08 14:38:21,944 [WATCHDOG] INFO: Heartbeat file: C:\Users\suraj\AppData\Local\Temp\cv_heartbeat
+2026-04-08 14:38:21,944 [WATCHDOG] INFO: Starting CV process (attempt #1)...
+2026-04-08 14:38:21,954 [WATCHDOG] INFO: Logged event: CV_STARTED | {'pid': 21880}
+2026-04-08 14:38:21,956 [WATCHDOG] INFO: CV process started. PID=21880
+2026-04-08 14:38:22,960 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 14:38:23,975 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 14:38:24,990 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 14:38:25,996 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 14:38:26,997 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 14:38:28,001 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 14:38:29,006 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 14:38:29,535 [WATCHDOG] INFO: Watchdog shutting down gracefully...
+2026-04-08 14:38:29,536 [WATCHDOG] INFO: Logged event: WATCHDOG_STOPPED | {'restart_total': 0}
+2026-04-08 14:38:30,036 [WATCHDOG] ERROR: SOFT RESET triggered. Reason: Process died (exit code 1)
+2026-04-08 14:38:30,038 [WATCHDOG] INFO: Logged event: SOFT_RESET | {'reason': 'Process died (exit code 1)', 'restart_count': 0, 'pid_killed': 21880}
+2026-04-08 14:38:31,073 [WATCHDOG] INFO: Starting CV process (attempt #2)...
+2026-04-08 14:38:31,077 [WATCHDOG] INFO: Logged event: CV_STARTED | {'pid': 1836}
+2026-04-08 14:38:31,078 [WATCHDOG] INFO: CV process started. PID=1836
+2026-04-08 14:40:12,146 [WATCHDOG] INFO: Watchdog service started.
+2026-04-08 14:40:12,147 [WATCHDOG] INFO: Heartbeat file: C:\Users\suraj\AppData\Local\Temp\cv_heartbeat
+2026-04-08 14:40:12,147 [WATCHDOG] INFO: Starting CV process (attempt #1)...
+2026-04-08 14:40:12,156 [WATCHDOG] INFO: Logged event: CV_STARTED | {'pid': 24968}
+2026-04-08 14:40:12,156 [WATCHDOG] INFO: CV process started. PID=24968
+2026-04-08 14:40:13,170 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 14:40:14,173 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 14:40:15,181 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 14:40:15,380 [WATCHDOG] INFO: Watchdog shutting down gracefully...
+2026-04-08 14:40:15,381 [WATCHDOG] INFO: Logged event: WATCHDOG_STOPPED | {'restart_total': 0}
+2026-04-08 14:40:15,382 [WATCHDOG] INFO: Watchdog terminated
+2026-04-08 14:40:33,769 [WATCHDOG] INFO: Watchdog service started.
+2026-04-08 14:40:33,769 [WATCHDOG] INFO: Heartbeat file: C:\Users\suraj\AppData\Local\Temp\cv_heartbeat
+2026-04-08 14:40:33,770 [WATCHDOG] INFO: Starting CV process (attempt #1)...
+2026-04-08 14:40:33,778 [WATCHDOG] INFO: Logged event: CV_STARTED | {'pid': 16944}
+2026-04-08 14:40:33,778 [WATCHDOG] INFO: CV process started. PID=16944
+2026-04-08 14:40:34,786 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 14:40:35,790 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 14:40:36,129 [WATCHDOG] INFO: Watchdog shutting down gracefully...
+2026-04-08 14:40:36,130 [WATCHDOG] INFO: Logged event: WATCHDOG_STOPPED | {'restart_total': 0}
+2026-04-08 14:40:36,130 [WATCHDOG] INFO: Watchdog terminated
+2026-04-08 18:05:21,982 [WATCHDOG] INFO: Watchdog service started.
+2026-04-08 18:05:21,983 [WATCHDOG] INFO: Heartbeat file: C:\Users\suraj\AppData\Local\Temp\cv_heartbeat
+2026-04-08 18:05:21,983 [WATCHDOG] INFO: Starting CV process (attempt #1)...
+2026-04-08 18:05:21,992 [WATCHDOG] INFO: Logged event: CV_STARTED | {'pid': 14524}
+2026-04-08 18:05:21,993 [WATCHDOG] INFO: CV process started. PID=14524
+2026-04-08 18:05:22,994 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 18:05:24,004 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 18:05:24,497 [WATCHDOG] INFO: Watchdog shutting down gracefully...
+2026-04-08 18:05:24,500 [WATCHDOG] INFO: Logged event: WATCHDOG_STOPPED | {'restart_total': 0}
+2026-04-08 18:05:24,501 [WATCHDOG] INFO: Watchdog terminated
+2026-04-08 20:44:15,442 [WATCHDOG] INFO: Watchdog service started.
+2026-04-08 20:44:15,443 [WATCHDOG] INFO: Heartbeat file: C:\Users\suraj\AppData\Local\Temp\cv_heartbeat
+2026-04-08 20:44:15,443 [WATCHDOG] INFO: Heartbeat file: C:\Users\suraj\AppData\Local\Temp\cv_heartbeat
+2026-04-08 20:44:15,443 [WATCHDOG] INFO: Starting CV process (attempt #1)...
+2026-04-08 20:44:15,443 [WATCHDOG] INFO: Starting CV process (attempt #1)...
+2026-04-08 20:44:15,458 [WATCHDOG] INFO: Logged event: CV_STARTED | {'pid': 3280}
+2026-04-08 20:44:15,458 [WATCHDOG] INFO: Logged event: CV_STARTED | {'pid': 25356}
+2026-04-08 20:44:15,458 [WATCHDOG] INFO: CV process started. PID=25356
+2026-04-08 20:44:15,458 [WATCHDOG] INFO: CV process started. PID=3280
+2026-04-08 20:44:16,461 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:17,466 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:18,479 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:19,485 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:20,493 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:21,499 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:22,504 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:23,516 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:24,522 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:25,536 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:26,536 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:27,542 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:28,543 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:29,545 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:30,546 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:31,560 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:32,561 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:33,574 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:34,586 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:35,596 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:36,615 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:37,624 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:38,638 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:39,651 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:40,653 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:41,666 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:42,670 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:43,673 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:44,687 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:45,689 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:46,699 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:47,702 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:48,712 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:49,713 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:50,726 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:51,739 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:52,755 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:53,759 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:54,775 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:55,776 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:56,793 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:57,806 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:58,806 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:44:59,820 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:00,821 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:01,835 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:02,841 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:03,853 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:04,855 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:05,860 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:06,873 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:07,874 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:08,878 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:09,881 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:10,893 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:11,895 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:12,943 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:13,959 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:14,970 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:15,982 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:16,993 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:17,995 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:19,005 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:20,016 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:21,026 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:22,042 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:23,059 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:24,070 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:25,086 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:26,101 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:27,103 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:28,121 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:29,132 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:30,145 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:31,158 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:32,175 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:33,180 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:34,181 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:35,195 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:36,211 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:37,225 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:38,237 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:39,250 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:40,263 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:41,264 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:42,279 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:43,281 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:44,294 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:45,304 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:46,315 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:47,325 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:48,336 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:49,347 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:50,353 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:51,395 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:52,405 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:53,410 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:54,415 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:55,417 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:56,432 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:57,445 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:58,459 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:45:59,471 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:00,472 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:01,483 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:02,496 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:03,511 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:04,521 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:05,533 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:06,548 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:07,553 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:08,554 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:09,556 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:10,572 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:11,588 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:12,601 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:13,616 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:14,625 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:15,639 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:16,652 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:17,665 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:18,680 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:19,681 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:20,692 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:21,700 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:22,714 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:23,722 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:24,733 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:25,735 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:26,750 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:27,763 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:28,778 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:29,792 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:30,793 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:31,806 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:32,810 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:33,813 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:34,815 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:35,819 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:36,831 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:37,832 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:38,848 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:39,859 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:40,861 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:41,866 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:42,871 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:43,876 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:44,877 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:45,883 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:46,888 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:47,891 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:48,895 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:49,901 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:50,904 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:51,921 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:52,926 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:53,941 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:54,945 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:55,949 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:56,952 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:57,968 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:58,973 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:46:59,981 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:00,983 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:01,984 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:02,996 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:04,012 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:05,027 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:06,032 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:07,047 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:08,048 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:09,052 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:10,054 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:11,058 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:12,062 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:13,077 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:14,082 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:15,097 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:16,100 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:17,110 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:18,121 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:19,123 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:20,126 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:21,129 [WATCHDOG] INFO: CV process healthy [OK]
+2026-04-08 20:47:21,823 [WATCHDOG] INFO: Watchdog shutting down gracefully...
+2026-04-08 20:47:21,827 [WATCHDOG] INFO: Logged event: WATCHDOG_STOPPED | {'restart_total': 0}
+2026-04-08 20:47:21,828 [WATCHDOG] INFO: Watchdog terminated
